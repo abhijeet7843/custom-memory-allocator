@@ -55,16 +55,10 @@ g++ -std=c++17 main.cpp memory_allocator.cpp -o allocator
 ```
 
 ## Features
-- ✅ O(1) allocation and deallocation
-- ✅ Fixed-size block management
-- ✅ Free-list based memory reuse
-- ✅ Fragmentation reduction
-- ✅ Pointer validation
-- ✅ Memory statistics tracking
+- O(1) allocation and deallocation
+- Fixed-size block management
+- Free-list based memory reuse
+- Fragmentation reduction
+- Pointer validation
+- Memory statistics tracking
 
-## Interview Talking Points
-1. **Why memory pool?** → Avoids repeated OS calls, reduces fragmentation
-2. **Why free list?** → O(1) allocation — just pop the head
-3. **Why O(1)?** → No searching needed, head of list is always next free block
-4. **Fragmentation?** → Fixed-size blocks eliminate external fragmentation
-5. **Real world use?** → Game engines, embedded systems, Qualcomm DSP firmware
